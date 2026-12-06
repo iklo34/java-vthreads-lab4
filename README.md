@@ -152,3 +152,5 @@ Windows (PowerShell):
 ```
 
 Звіт про тести: `build/reports/tests/test/index.html`
+#   j a v a - v t h r e a d s - l a b 4  
+ 
